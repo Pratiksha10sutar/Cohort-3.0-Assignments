@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Grid UI</title>
+    <!-- Google Fonts -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> -->
+    <!-- <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    /> -->
+    <!-- FontAwesome Icons for Menu -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- External CSS stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=mail"
+    />
+  </head>
+  <body>
+    <div class="grid-container">
+      
+      <div class="card card-avatar-1">
+        <img src="images/top.jpg" alt="Avatar Character" class="cover-image" />
+      </div>
+
+    
+      <div class="card card-cases">
+        <img
+          src="images/flower.png"
+          alt="More Cases Loop"
+          class="center-badge-image"
+        />
+      </div>
+
+     
+      <div class="card card-menu">
+        <div class="menu-item">
+          <div><i class="bi bi-grid"></i></i> Categories</div>
+        </div>
+        <div class="menu-item">
+          <div><i class="bi bi-credit-card"></i></i> Payment</div>
+        </div>
+        <div class="menu-item">
+          <div><i class="bi bi-person"></i></i> Authors</div>
+        </div>
+        <div class="menu-item active">
+          <div><i class="fa-solid fa-gavel"></i> Auction</div>
+          <span class="menu-indicator"></span>
+        </div>
+        <div class="menu-item">
+          <div><i class="bi bi-graph-up-arrow"></i> Sales</div>
+        </div>
+        <div class="menu-item">
+          <div><i class="bi bi-star"></i> Reviews</div>
+        </div>
+        <div class="div"></div>
+        <div class="menu-item contact-item">
+          <div><span class="material-symbols-outlined"> mail </span> Contacts</div>
+        </div>
+      </div>
+
+    
+      <div class="card card-notice">
+        <div class="notice-box">
+          <img
+            src="images/emoji.webp"
+            alt="Smile icon"
+            class="inline-asset-icon"
+          />
+          <span>Only exclusive illustrations</span>
+        </div>
+           <div class="divider"></div>
+        <div class="notice-box">
+          <img
+            src="images/square.png"
+            alt="Cube icon"
+            class="inline-asset-icon"
+          />
+          <span>We do not sell works on stock</span>
+        </div>
+      </div>
+
+      <!-- Card 5: Large Vertical Branding Display -->
+      <div class="card card-branding">
+        <div class="brand-title">
+          <h1>Butusic</h1>
+          <div class="brand-subtitle">Illustrations Exhibition</div>
+        </div>
+
+        <div>
+          <div class="barcode-wrapper"></div>
+          <div class="crypto-accept">
+            <img
+              src="images/B.jpg"
+              alt="Bitcoin Token"
+              class="btc-asset-icon"
+            />
+            <p>We accept more<br />than just bitcoins</p>
+          </div>
+
+          <img
+            src="images/barcode.png"
+            alt="Barcode Display"
+            class="barcode-asset"
+          />
+        </div>
+      </div>
+
+      
+      <div class="card card-exhibition">
+        <div class="location-tag">
+          <i id="location" class="fa-solid fa-location-dot"></i>
+          <span
+           id="span" >1217 PURRWEB<br />
+            STREET, LA</span
+          >
+        </div>
+        <div class="exhibition-title">
+          First Exhibition of<br> Illustrations Offline
+        </div>
+        <div class="exhibition-link">butusic.com/exhibition</div>
+      </div>
+
+    
+      <div class="card card-avatar-2">
+        <img
+          src="images/right.jpg"
+          alt="Avatar Purple Sweater"
+          class="cover-image"
+        />
+      </div>
+
+   
+      <div class="card card-badges">
+        <img src="images/award.png" alt="Award Badge" class="row-badge-item" />
+        <img src="images/award.png" alt="Award Badge" class="row-badge-item" />
+        <img src="images/award.png" alt="Award Badge" class="row-badge-item" />
+        <img src="images/award.png" alt="Award Badge" class="row-badge-item" />
+      </div>
+
+      
+      <div class="card card-appstore">
+        <div class="appstore-content">
+          <img src="images/scanner.png" alt="QR Code" class="qr-asset-image" />
+          <div class="appstore-text">
+            <strong>APPSTORE</strong>
+            <div class="arrow-diagonal">
+              <i class="bi bi-arrow-up-right"></i>
+            </div>
+            Download the app and get<br />
+            10% off your first purchase
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-reviews">
+        <div class="reviews-left">
+          <h2>Only the best<br />authors</h2>
+          <div class="reviews-sub">184 guys with a unique vision</div>
+        </div>
+        <div class="reviews-right">
+          <div>
+            <div class="rating-num">4.97</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+          </div>
+          <button class="btn-reviews">
+            Best Reviews <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
